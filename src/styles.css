@@ -1,0 +1,27 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0f1a;
+  --panel: #131a2b;
+  --panel-border: #232c42;
+  --text: #e7ebf5;
+  --text-muted: #8b94ab;
+  --accent: #e63950;
+  --accent-hover: #ff4d63;
+  --badge-bg: #1c2438;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+}

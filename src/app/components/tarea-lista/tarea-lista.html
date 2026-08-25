@@ -1,0 +1,15 @@
+<section class="tarea-lista">
+  <span class="tarea-lista__badge">📋 TareaListaComponent</span>
+
+  @if (tareas.length === 0) {
+    <p class="tarea-lista__vacio">Todavía no hay tareas registradas.</p>
+  } @else {
+    @for (tarea of tareas; track trackByTareaId($index, tarea)) {
+      <app-tarea-card
+        [tarea]="tarea"
+        (actualizar)="actualizarTarea.emit($event)"
+        (eliminar)="eliminarTarea.emit($event)"
+      />
+    }
+  }
+</section>

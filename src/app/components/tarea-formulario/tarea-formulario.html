@@ -1,0 +1,24 @@
+<form class="tarea-formulario" (ngSubmit)="agregarTarea()">
+  <span class="tarea-formulario__badge">📝 TareaFormulario</span>
+
+  <input
+    class="tarea-formulario__input"
+    type="text"
+    name="nombre"
+    placeholder="Nombre de la tarea..."
+    [(ngModel)]="nombre"
+    required
+  />
+
+  <input
+    class="tarea-formulario__input"
+    type="text"
+    name="descripcion"
+    placeholder="Descripción corta..."
+    [(ngModel)]="descripcion"
+  />
+
+  <button type="submit" class="tarea-formulario__boton" [disabled]="!nombre.trim()">
+    + Agregar Tarea
+  </button>
+</form>

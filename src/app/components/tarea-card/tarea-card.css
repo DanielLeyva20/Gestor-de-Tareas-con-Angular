@@ -1,0 +1,103 @@
+.tarea-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+.tarea-card--completada .tarea-card__nombre {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.tarea-card__check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.tarea-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.tarea-card__nombre {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.tarea-card__descripcion {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.tarea-card__acciones {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tarea-card__boton {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.tarea-card__boton--editar {
+  background: rgba(245, 158, 11, 0.2);
+}
+
+.tarea-card__boton--eliminar {
+  background: rgba(230, 57, 80, 0.2);
+}
+
+.tarea-card--edicion {
+  align-items: stretch;
+}
+
+.tarea-card__edicion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.tarea-card__edicion-input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.tarea-card__edicion-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.tarea-card__edicion-acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.tarea-card__boton--guardar {
+  background: rgba(34, 197, 94, 0.2);
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.tarea-card__boton--cancelar {
+  background: rgba(148, 163, 184, 0.2);
+  color: var(--text-muted);
+}

@@ -1,0 +1,66 @@
+@if (!editando) {
+  <article class="tarea-card" [class.tarea-card--completada]="tarea.completada">
+    <label class="tarea-card__check">
+      <input type="checkbox" [checked]="tarea.completada" (change)="toggleCompletada()" />
+    </label>
+
+    <div class="tarea-card__info">
+      <p class="tarea-card__nombre">{{ tarea.nombre }}</p>
+      @if (tarea.descripcion) {
+        <p class="tarea-card__descripcion">{{ tarea.descripcion }}</p>
+      }
+    </div>
+
+    <div class="tarea-card__acciones">
+      <button
+        type="button"
+        class="tarea-card__boton tarea-card__boton--editar"
+        (click)="iniciarEdicion()"
+        aria-label="Editar tarea"
+      >
+        ✏️
+      </button>
+      <button
+        type="button"
+        class="tarea-card__boton tarea-card__boton--eliminar"
+        (click)="eliminarTarea()"
+        aria-label="Eliminar tarea"
+      >
+        🗑️
+      </button>
+    </div>
+  </article>
+} @else {
+  <article class="tarea-card tarea-card--edicion">
+    <div class="tarea-card__edicion">
+      <input
+        class="tarea-card__edicion-input"
+        type="text"
+        name="nombreEditado"
+        [(ngModel)]="nombreEditado"
+      />
+      <input
+        class="tarea-card__edicion-input"
+        type="text"
+        name="descripcionEditada"
+        [(ngModel)]="descripcionEditada"
+      />
+      <div class="tarea-card__edicion-acciones">
+        <button
+          type="button"
+          class="tarea-card__boton tarea-card__boton--guardar"
+          (click)="guardarEdicion()"
+        >
+          Guardar
+        </button>
+        <button
+          type="button"
+          class="tarea-card__boton tarea-card__boton--cancelar"
+          (click)="cancelarEdicion()"
+        >
+          Cancelar
+        </button>
+      </div>
+    </div>
+  </article>
+}

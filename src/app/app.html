@@ -1,0 +1,11 @@
+<app-navbar />
+
+<main class="contenedor">
+  <app-tarea-formulario (tareaCreada)="agregarTarea($event)" />
+
+  <app-tarea-lista
+    [tareas]="tareas()"
+    (actualizarTarea)="actualizarTarea($event)"
+    (eliminarTarea)="eliminarTarea($event)"
+  />
+</main>

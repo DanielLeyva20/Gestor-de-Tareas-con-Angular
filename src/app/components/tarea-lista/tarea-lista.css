@@ -1,0 +1,24 @@
+.tarea-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.tarea-lista__badge {
+  align-self: flex-start;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.15);
+  color: #63a4ff;
+  border: 1px solid rgba(59, 130, 246, 0.4);
+}
+
+.tarea-lista__vacio {
+  color: var(--text-muted);
+  font-size: 14px;
+}
